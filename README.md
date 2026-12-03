@@ -2,6 +2,18 @@
 
 Sistema desktop em **Java 21 (LTS) + JavaFX 21 + MySQL 8**, baseado nos requisitos funcionais e no modelo EER enviados.
 
+## Telas do sistema
+
+### Acesso e atendimento
+| Login | Consulta | Prontuário |
+| :---: | :---: | :---: |
+| ![Tela de login](assets/tela-login.png) | ![Tela de consulta](assets/tela-consulta.png) | ![Tela de prontuário](assets/tela-prontuario.png) |
+
+### Prescrição e emissão de receita
+| Prescrição médica | Salvando receita | Receita no navegador |
+| :---: | :---: | :---: |
+| ![Tela de prescrição](assets/tela-prescricao.png) | ![Salvando receita](assets/tela-salvando-receita.png) | ![Receita no navegador](assets/tela-receita-browser.png) |
+
 ## Requisitos
 - JDK 21 (ex.: Temurin 21) e Maven 3.9+
 - MySQL 8 em execução
